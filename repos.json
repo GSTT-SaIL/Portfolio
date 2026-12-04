@@ -1,6 +1,16 @@
 {
   "repos": [
     {
+      "name": "Photos",
+      "description": "The shared stock photo library for SaIL apps. Apps load the list of photos from this repo instead of keeping their own copies.",
+      "html_url": "https://github.com/GSTT-SaIL/Photos",
+      "homepage": "https://gstt-sail.github.io/Photos/",
+      "fork": false,
+      "default_branch": "main",
+      "license": null,
+      "latestReleaseUrl": ""
+    },
+    {
       "name": "SaIL-Away",
       "description": "SaIL Facility and team management system. Source code available - WEBAPP FOR INTERNAL USE ONLY",
       "html_url": "https://github.com/GSTT-SaIL/SaIL-Away",
